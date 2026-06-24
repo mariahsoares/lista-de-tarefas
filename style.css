@@ -1,0 +1,49 @@
+/* Estilo geral da página */
+body {
+  margin: 0;
+}
+
+/* Área principal */
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Organiza campo e botão */
+form {
+  display: flex;
+  gap: 8px;
+}
+
+/* Campo de entrada */
+input {
+  flex: 1;
+}
+
+/* Remove o recuo padrão da lista */
+ul {
+  padding: 0;
+}
+
+/* Organiza cada tarefa */
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+  list-style: none;
+}
+
+/* Mensagens */
+.erro {
+  color: red;
+}
+
+.sucesso {
+  color: green;
+}
+
+/* tarefa concluída */
+.concluida {
+  text-decoration: line-through;
+}
